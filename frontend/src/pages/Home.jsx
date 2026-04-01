@@ -1,5 +1,7 @@
 import Events from "./Events";
 import About from "./About";
+import Team from "./Team";
+import JoinUs from "./JoinUs";
 
 export default function Home() {
   return (
@@ -13,7 +15,7 @@ export default function Home() {
         />
 
         {/* Blue gradient overlay — matches Figma teal/navy blend */}
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-blue-500/75 to-blue-500/95" />
+        <div className="absolute inset-0 bg-gradient-to-r min-h-screen from-[#0d2250]/90 via-[#0e4a6e]/90 to-[#0a7a9a]/80" />
 
         {/* Extra depth layer */}
         <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/50 to-gray-500/30" />
@@ -40,6 +42,8 @@ export default function Home() {
       </section>
       <section id="about" className="h-screen bg-blue-200"><About/></section>
       <section id="events" className="h-screen bg-green-200"><Events/></section>
+      <section id="events" className="h-screen bg-green-200"><Team/></section>
+      <section id="events" className="h-screen bg-green-200"><JoinUs/></section>
     </main>
   );
 }

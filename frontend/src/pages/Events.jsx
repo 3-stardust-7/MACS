@@ -53,11 +53,12 @@ export default function Events() {
           style={{ backgroundImage: "url('/event.png')" }}
         />
 
-        {/* Blue gradient overlay — matches Figma teal/navy blend */}
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-blue-500/75 to-blue-500/95" />
+         {/* Blue gradient overlay — matches Figma teal/navy blend */}
+        <div className="absolute inset-0 bg-gradient-to-r min-h-screen from-[#0d2250]/80 via-[#0e4a6e]/90 to-[#0a7a9a]/80" />
 
         {/* Extra depth layer */}
-        <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/50 to-gray-500/30" />
+        <div className="absolute inset-0 bg-gradient-to-r from-gray-900/90 via-gray-900/50 to-blue-500/30" />
+        
       <section className="relative z-10 pt-[140px] pb-24 px-8 md:px-14 lg:px-20">
         {/* Heading */}
         <div className="mb-10">

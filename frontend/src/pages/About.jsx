@@ -1,6 +1,6 @@
 export default function About() {
   return (
-    <main className="min-h-screen bg-gradient-to-br from-[#0d2240] via-[#0e4a6e] to-[#0a7a8a] relative overflow-hidden">
+    <main className=" relative overflow-hidden">
 
       {/* Content */}
       <section className="flex flex-col items-center justify-center min-h-screen text-center px-6 md:px-16 pt-[100px] pb-20">
@@ -10,10 +10,10 @@ export default function About() {
           style={{ backgroundImage: "url('/ppl.png')" }}
         />
         {/* Blue gradient overlay — matches Figma teal/navy blend */}
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-blue-500/75 to-blue-500/95" />
+        <div className="absolute inset-0 bg-gradient-to-r min-h-screen from-[#0d2250]/80 via-[#0e4a6e]/90 to-[#0a7a9a]/80" />
 
         {/* Extra depth layer */}
-        <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/50 to-gray-500/30" />
+        <div className="absolute inset-0 bg-gradient-to-r from-gray-900/90 via-gray-900/50 to-blue-500/30" />
 
         <h1 className="text-4xl z-10 md:text-5xl lg:text-6xl font-extrabold text-white mb-8">
           Who we are ?

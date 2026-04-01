@@ -72,10 +72,10 @@ function EventCard({ event }) {
       )}
 
       {/* Blue overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-indigo-900 via-indigo-700/90 to-indigo-500/80" />
+      <div className="absolute inset-0 bg-indigo-600/50" />
 
       {/* Extra depth layer */}
-        <div className="absolute inset-0 bg-gradient-to-r from-gray-900/80 via-gray-900/50 to-gray-500/50" />
+        <div className="absolute inset-0 bg-gray-900/60" />
 
       {/* Border */}
       <div className="absolute inset-0 rounded-2xl border border-[#2a6a9a]/50" />
