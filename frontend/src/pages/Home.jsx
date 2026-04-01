@@ -1,10 +1,11 @@
-import Navbar from "../components/Navbar";
+import Events from "./Events";
+import About from "./About";
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#0a1628] font-sans">
       {/* ── HERO SECTION ── */}
-      <section className="relative w-full min-h-screen overflow-hidden">
+      <section id="home" className="relative w-full min-h-screen overflow-hidden">
         {/* Background Image */}
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -12,13 +13,10 @@ export default function Home() {
         />
 
         {/* Blue gradient overlay — matches Figma teal/navy blend */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#0d2240]/85 via-[#0e4a6e]/75 to-[#0a7a8a]/60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-blue-500/75 to-blue-500/95" />
 
         {/* Extra depth layer */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0a1628]/70 via-transparent to-[#0d1e35]/40" />
-
-        {/* Navbar sits on top of the image */}
-        <Navbar />
+        <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/50 to-gray-500/30" />
 
         {/* Hero Content */}
         <div className="relative z-10 flex flex-col justify-center min-h-screen px-8 md:px-16 lg:px-24 pt-[100px]">
@@ -40,6 +38,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <section id="about" className="h-screen bg-blue-200"><About/></section>
+      <section id="events" className="h-screen bg-green-200"><Events/></section>
     </main>
   );
 }
