@@ -1,49 +1,8 @@
 import EventCarousel from "../components/EventCarousel";
-
-const events = [
-  {
-    title: "LINUX 101:",
-    subtitle: "Getting into Linux",
-    description:
-      "The session was organized to provide students with insights into the working of Linux and its importance in modern computing environments.",
-    image: "/tedx.png",
-    resourceLink: "#",
-  },
-  {
-    title: "LINUX 101:",
-    subtitle: "Getting into Linux",
-    description:
-      "The session was organized to provide students with insights into the working of Linux and its importance in modern computing environments.",
-    image: "/tedx.png",
-    resourceLink: "#",
-  },
-  {
-    title: "LINUX 101:",
-    subtitle: "Getting into Linux",
-    description:
-      "The session was organized to provide students with insights into the working of Linux and its importance in modern computing environments.",
-    image: "/tedx.png",
-    resourceLink: "#",
-  },
-  {
-    title: "LINUX 101:",
-    subtitle: "Getting into Linux",
-    description:
-      "The session was organized to provide students with insights into the working of Linux and its importance in modern computing environments.",
-    image: "/tedx.png",
-    resourceLink: "#",
-  },
-  {
-    title: "LINUX 101:",
-    subtitle: "Getting into Linux",
-    description:
-      "The session was organized to provide students with insights into the working of Linux and its importance in modern computing environments.",
-    image: "/tedx.png",
-    resourceLink: "#",
-  },
-];
+import { useAPI } from "../hooks/useAPI";
 
 export default function Events() {
+  const { data: events, loading } = useAPI('/api/events/');
   return (
     <main className="min-h-screen bg-gradient-to-br from-[#0d2240] via-[#0e4a6e] to-[#0a7a8a] relative overflow-hidden font-sans">
 
@@ -73,7 +32,7 @@ export default function Events() {
         </div>
 
         {/* Carousel */}
-        <EventCarousel events={events} />
+        <EventCarousel events={events || []} />
       </section>
     </main>
   );

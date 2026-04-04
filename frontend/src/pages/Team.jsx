@@ -26,8 +26,8 @@ export default function Team() {
           <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-4">
             Meet the team
           </h2>
-          <p className="text-gray-300 text-sm md:text-base max-w-lg leading-relaxed">
-            Lorem ipsum dolor sit amet...
+          <p className="text-gray-300 text-2xl md:text-base leading-relaxed">
+            Meet the minds that make everything possible.A group of passionate individuals building something meaningful.
           </p>
         </div>
 

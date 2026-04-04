@@ -67,7 +67,11 @@ function EventCard({ event }) {
       {event.image && (
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat transition-transform duration-500 group-hover:scale-105"
-          style={{ backgroundImage: `url('${event.image}')` }}
+          style={{
+  backgroundImage: event.image
+    ? `url('http://localhost:8000${event.image}')`
+    : "none"
+}}
         />
       )}
 
@@ -81,17 +85,20 @@ function EventCard({ event }) {
       <div className="absolute inset-0 rounded-2xl border border-[#2a6a9a]/50" />
 
       {/* Content */}
-      <div className="relative z-10 p-7 flex flex-col justify-between h-full min-h-[260px]">
+      <div className="relative z-10 md:p-12 sm:p-7 p-2 flex flex-col justify-between h-full min-h-[260px]">
         <div>
-          <p className="text-[#4FC3F7] text-xs font-bold tracking-widest uppercase mb-1">
+          {/* <p className="text-[#4FC3F7] text-xs font-bold tracking-widest uppercase mb-1">
             {event.title}
-          </p>
-          <h3 className="text-white text-2xl font-extrabold mb-4 leading-snug">
-            {event.subtitle}
+          </p> */}
+          <h3 className="text-white text-sm sm:text-xl md:text-3xl font-extrabold mb-4 leading-snug">
+            {event.title}
           </h3>
-          <p className="text-gray-300 text-sm leading-relaxed">
-            {event.description}
-          </p>
+          <p className="text-gray-400 text-xs mb-2">
+          {new Date(event.date).toLocaleDateString()}
+        </p>
+                <p className="text-gray-300 text-sm sm:text-xl md:text-xl  leading-relaxed whitespace-pre-line">
+          {event.description}
+        </p>
         </div>
 
         {event.resourceLink !== undefined && (

@@ -41,8 +41,8 @@ function MemberCard({ member }) {
 
       {/* Name & role */}
       <div className="text-center">
-        <p className="text-white text-xs font-bold leading-snug">{member.name}</p>
-        <p className="text-gray-400 text-[10px] leading-tight mt-0.5">{member.position}</p>
+        <p className="text-white text-xl font-bold leading-snug">{member.name}</p>
+        <p className="text-gray-400 text-s leading-tight mt-0.5">{member.position}</p>
       </div>
     </div>
   );

@@ -1,4 +1,7 @@
+import { useAPI } from "../hooks/useAPI";
+
 export default function About() {
+  const { data: about, loading } = useAPI('/api/about/');
   return (
     <main className=" relative overflow-hidden">
 
@@ -19,10 +22,7 @@ export default function About() {
           Who we are ?
         </h1>
         <p className="text-gray-200 z-10 text-sm md:text-base max-w-xl leading-relaxed">
-          The MEC Association of Computer Science &amp; Engineering students is
-          the official student body for Computer Science &amp; Engineering
-          students at Model Engineering College, Thrikkakara. By providing peer
-          learning, MACS is the cornerstone of MEC's digital presence.
+          {about?.description}
         </p>
       </section>
     </main>
