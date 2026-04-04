@@ -7,7 +7,7 @@ function MemberCard({ member }) {
     <div className="flex flex-col  items-center gap-3">
 
       {/* Photo stack — give padding so rotated card isn't clipped */}
-      <div className="relative w-[120px] h-[120px] md:w-[180px] md:h-[180px] lg:w-[230px] lg:h-[230px]" style={{ padding: 6 }}>
+      <div className="relative w-[120px] h-[120px] md:w-[180px] md:h-[180px] lg:w-[200px] lg:h-[200px]" style={{ padding: 6 }}>
 
         {/* Tilted white square behind */}
         <div

@@ -1,6 +1,7 @@
 import { useState, useRef } from "react";
 
-const CARD_WIDTH = 820; // px — wide enough to feel "big"
+const CARD_WIDTH = 700; 
+const CARD_HEIGHT = 400; 
 const GAP = 50;
 
 export default function EventCarousel({ events }) {
@@ -31,7 +32,7 @@ export default function EventCarousel({ events }) {
       <div
         ref={trackRef}
         onScroll={handleScroll}
-        className="flex overflow-x-auto gap-6 pb-4 snap-x snap-mandatory scroll-smooth no-scrollbar"
+        className="flex overflow-x-auto md:gap-40 gap-10 sm:gap-20 pb-4 snap-x snap-mandatory scroll-smooth no-scrollbar"
         style={{ scrollbarWidth: "none" }}
       >
         {events.map((event, i) => (
@@ -60,9 +61,10 @@ export default function EventCarousel({ events }) {
 function EventCard({ event }) {
   return (
     <div
-      className="relative flex-shrink-0 rounded-2xl overflow-hidden snap-start group"
-      style={{ width: CARD_WIDTH, minHeight: 460 }}
-    >
+  className="relative flex-shrink-0 rounded-2xl overflow-hidden snap-start group 
+             w-[300px] sm:w-[500px] md:w-[700px]
+             min-h-[250px] sm:min-h-[320px] md:min-h-[400px]"
+>
       {/* BG image */}
       {event.image && (
         <div

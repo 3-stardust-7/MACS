@@ -40,7 +40,7 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 px-8 h-[100px] flex items-center justify-between">
+    <nav className="fixed top-0 left-0 w-full z-50 px-8 sm:px-8 md:px-40 h-[100px] flex items-center justify-between">
       {/* Subtle bg so navbar stays readable while scrolling */}
       <div className="absolute inset-0 bg-transparent backdrop-blur-sm" />
 
@@ -48,12 +48,12 @@ export default function Navbar() {
 <div className="relative z-10">
   <button
     onClick={() => scrollTo("home")}
-    className="w-12 h-12 border-2 border-white bg-white flex items-center justify-center rounded-md"
+    className="w-10 md:w-14 h-10 md:h-14 border-2 border-white bg-white flex items-center justify-center rounded-md"
   >
     <img
       src="/logo.png"
       alt="MACS"
-      className="w-8 h-8 object-contain"
+      className="w-8 md:w-12 h-8 md:h-12 object-contain"
     />
   </button>
 </div>
@@ -64,7 +64,7 @@ export default function Navbar() {
           <button
             key={link.label}
             onClick={() => scrollTo(link.to)}
-            className={`text-sm font-semibold tracking-widest transition-colors duration-200 ${
+            className={`md:text-xl sm:text-lg text-sm  font-semibold tracking-widest transition-colors duration-200 ${
               activeSection === link.to
                 ? "text-white font-bold"
                 : "text-gray-300 hover:text-white"
@@ -75,7 +75,7 @@ export default function Navbar() {
         ))}
         <button
           onClick={() => scrollTo("join")}
-          className="text-sm font-bold tracking-widest text-black hover:text-white transition-colors duration-200"
+          className="md:text-xl sm:text-lg text-sm font-bold tracking-widest text-yellow-400 hover:text-white transition-colors duration-200"
         >
           JOIN US
         </button>

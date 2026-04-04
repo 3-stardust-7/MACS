@@ -18,10 +18,10 @@ export default function About() {
         {/* Extra depth layer */}
         <div className="absolute inset-0 bg-gradient-to-r from-gray-900/90 via-gray-900/50 to-blue-500/30" />
 
-        <h1 className="text-4xl z-10 md:text-5xl lg:text-6xl font-extrabold text-white mb-8">
+        <h1 className="text-4xl clash-heading  z-10 md:text-5xl lg:text-7xl font-extrabold text-white mb-8">
           Who we are ?
         </h1>
-        <p className="text-gray-200 z-10 text-sm md:text-base max-w-xl leading-relaxed">
+        <p className="text-gray-200 z-10 text-sm sm:text-xl md:text-2xl max-w-6xl leading-relaxed">
           {about?.description}
         </p>
       </section>
