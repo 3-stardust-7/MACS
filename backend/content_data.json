@@ -1,0 +1,150 @@
+[
+{
+  "model": "content.aboutus",
+  "pk": 1,
+  "fields": {
+    "description": "The MEC Association of Computer Students (MACS) is a student-driven initiative formed by the Department of Computer Science and Engineering. Established with the vision of fostering a strong aptitude for the field, MACS serves as a platform to inspire curiosity and deepen understanding of computer science among students.\r\nMACS is dedicated to creating awareness about the ever-evolving landscape of technology and the intricacies of the discipline. Through various workshops, events, and collaborative sessions, it strives to bridge the gap between academic curriculum and industry advancements.\r\nBy encouraging students to explore concepts beyond the classroom, MACS empowers them to stay updated, think innovatively, and develop practical skills essential for the real world",
+    "updated_at": "2026-04-04T13:40:04.248Z"
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 1,
+  "fields": {
+    "name": "Aysha Fymin Majeed",
+    "position": "Staff in Charge",
+    "photo": "team/Aysha.png",
+    "order": 0
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 2,
+  "fields": {
+    "name": "Nikhil Tomy",
+    "position": "Chairperson",
+    "photo": "team/Nikhil.png",
+    "order": 1
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 3,
+  "fields": {
+    "name": "Alex Mathew Biju",
+    "position": "Vice Chairperson",
+    "photo": "team/Alex.png",
+    "order": 2
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 4,
+  "fields": {
+    "name": "Diya Jojo",
+    "position": "Secretary",
+    "photo": "team/Diya.png",
+    "order": 3
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 5,
+  "fields": {
+    "name": "Devanarayan Nambiar",
+    "position": "Web Admin",
+    "photo": "team/Devanarayan.png",
+    "order": 4
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 6,
+  "fields": {
+    "name": "Nived R S",
+    "position": "Design Head",
+    "photo": "team/Nived.png",
+    "order": 5
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 7,
+  "fields": {
+    "name": "Joel K George",
+    "position": "Initiatives Head",
+    "photo": "team/Joel_hua7L9f.png",
+    "order": 6
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 8,
+  "fields": {
+    "name": "Arthana Sreekesh",
+    "position": "Outreach Head",
+    "photo": "team/Arthana_PzXTxEX.png",
+    "order": 7
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 9,
+  "fields": {
+    "name": "Nora Babu Kavukattu",
+    "position": "Content Head",
+    "photo": "team/Nora_b5NFefJ.png",
+    "order": 8
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 10,
+  "fields": {
+    "name": "Shahma Fathima",
+    "position": "Treasurer",
+    "photo": "team/Shahma.png",
+    "order": 9
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 11,
+  "fields": {
+    "name": "Alvin George",
+    "position": "Executive",
+    "photo": "team/Alvin.png",
+    "order": 10
+  }
+},
+{
+  "model": "content.teammember",
+  "pk": 12,
+  "fields": {
+    "name": "Alna Rebecca Siby",
+    "position": "Executive",
+    "photo": "team/Alna_9Gue5Wd.png",
+    "order": 11
+  }
+},
+{
+  "model": "content.pastevent",
+  "pk": 1,
+  "fields": {
+    "title": "Linux 101: Getting Into Linux",
+    "description": "The session was organized to provide students with\r\ninsights into the working of Linux and its importance in\r\nmodern Computing environments..",
+    "date": "2026-03-12",
+    "image": "events/Cybersecurity_PzJbGJN.png"
+  }
+},
+{
+  "model": "content.pastevent",
+  "pk": 2,
+  "fields": {
+    "title": "Intro To Cybersecurity",
+    "description": "This session was hosted by MACS with Offenso Academy to introduce students to the realm of cyber security. It offered insights into ethical hacking. digital defense, and real-world threats, equipping participants with foundational knowledge and sparking interest in securing the digital world.",
+    "date": "2026-03-12",
+    "image": "events/Cybersecurity.png"
+  }
+}
+]
