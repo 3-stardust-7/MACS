@@ -5,7 +5,7 @@ import JoinUs from "./JoinUs";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#0a1628] font-sans">
+    <main className="min-h-screen font-sans">
       {/* ── HERO SECTION ── */}
       <section id="home" className="relative w-full min-h-screen overflow-hidden">
         {/* Background Image */}
@@ -13,12 +13,13 @@ export default function Home() {
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{ backgroundImage: "url('/mec.png')" }}
         />
-
+{/* #FF8C00
+FFAE00 */}
         {/* Blue gradient overlay — matches Figma teal/navy blend */}
-        <div className="absolute inset-0 bg-gradient-to-r min-h-screen from-[#0d2250]/90 via-[#0e4a6e]/90 to-[#0a7a9a]/80" />
+        <div className="absolute inset-0 bg-gradient-to-br min-h-screen from-[#FFAE00] via-[#0e4a6e]/90 to-[#0a7a9a]/80" />
 
         {/* Extra depth layer */}
-        <div className="absolute inset-0 bg-gradient-to-r from-gray-900 via-gray-900/50 to-gray-500/30" />
+        <div className="absolute inset-0 bg-gradient-to-tr from-gray-900/50 via-gray-500/30 to-gray-500/30" />
 
         {/* Hero Content */}
         <div className="relative z-10 flex flex-col justify-center min-h-screen px-8 md:px-16 lg:px-24 pt-[100px]">

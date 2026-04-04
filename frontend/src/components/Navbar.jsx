@@ -45,16 +45,18 @@ export default function Navbar() {
       <div className="absolute inset-0 bg-transparent backdrop-blur-sm" />
 
       {/* Logo */}
-      <div className="relative z-10">
-        <button
-          onClick={() => scrollTo("home")}
-          className="w-10 h-10 border-2 border-white flex items-center justify-center"
-        >
-          <span className="text-white text-xs font-bold leading-none text-center">
-            MACS
-          </span>
-        </button>
-      </div>
+<div className="relative z-10">
+  <button
+    onClick={() => scrollTo("home")}
+    className="w-12 h-12 border-2 border-white bg-white flex items-center justify-center rounded-md"
+  >
+    <img
+      src="/logo.png"
+      alt="MACS"
+      className="w-8 h-8 object-contain"
+    />
+  </button>
+</div>
 
       {/* Desktop Nav */}
       <div className="relative z-10 hidden md:flex items-center gap-8">
@@ -64,8 +66,8 @@ export default function Navbar() {
             onClick={() => scrollTo(link.to)}
             className={`text-sm font-semibold tracking-widest transition-colors duration-200 ${
               activeSection === link.to
-                ? "text-white"
-                : "text-gray-400 hover:text-white"
+                ? "text-white font-bold"
+                : "text-gray-300 hover:text-white"
             }`}
           >
             {link.label}
@@ -73,7 +75,7 @@ export default function Navbar() {
         ))}
         <button
           onClick={() => scrollTo("join")}
-          className="text-sm font-bold tracking-widest text-yellow-500 hover:text-white transition-colors duration-200"
+          className="text-sm font-bold tracking-widest text-black hover:text-white transition-colors duration-200"
         >
           JOIN US
         </button>

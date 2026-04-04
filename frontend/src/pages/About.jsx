@@ -10,7 +10,7 @@ export default function About() {
           style={{ backgroundImage: "url('/ppl.png')" }}
         />
         {/* Blue gradient overlay — matches Figma teal/navy blend */}
-        <div className="absolute inset-0 bg-gradient-to-r min-h-screen from-[#0d2250]/80 via-[#0e4a6e]/90 to-[#0a7a9a]/80" />
+        <div className="absolute inset-0 bg-gradient-to-tr min-h-screen from-[#0d2250]/80 via-[#0e4a6e]/90 to-[#0a7a9a]/80" />
 
         {/* Extra depth layer */}
         <div className="absolute inset-0 bg-gradient-to-r from-gray-900/90 via-gray-900/50 to-blue-500/30" />
